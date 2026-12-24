@@ -40,6 +40,7 @@ Multi-tenant ERP for bars and restaurants: tables, tabs, kitchen, cash register 
 | [Chapa Delivery](https://github.com/fabiogomes95/chapa-delivery) | Burger shop delivery with Pix and real-time tracking; prototype | FastAPI, React, PostgreSQL |
 | [Cadastro Único Service Log](https://github.com/fabiogomes95/cadunico-extremoz) | Offline front-desk app for a social registry office; in production | Electron, SQLite |
 | [io.legenda](https://github.com/fabiogomes95/iolegenda) | Downloads and syncs subtitles on Linux | Rust, Tauri, React |
+| [KOrreio](https://github.com/fabiogomes95/korreio) | Fixes book metadata and sends books to Kindle, on Linux; in development | Python, Qt |
 | [Luma Control](https://github.com/fabiogomes95/luma-control) | Manages the home screen of LG TVs; in development | Rust, Tauri, React |
 
 ### Currently learning
@@ -82,6 +83,7 @@ ERP multi-tenant para bares e restaurantes: mesas, comandas, cozinha, caixa e es
 | [Chapa Delivery](https://github.com/fabiogomes95/chapa-delivery) | Delivery de hamburgueria com Pix e acompanhamento em tempo real; protótipo | FastAPI, React, PostgreSQL |
 | [Controle de Atendimentos do Cadastro Único](https://github.com/fabiogomes95/cadunico-extremoz) | App offline para a recepção do Cadastro Único; em produção | Electron, SQLite |
 | [io.legenda](https://github.com/fabiogomes95/iolegenda) | Baixa e sincroniza legendas no Linux | Rust, Tauri, React |
+| [KOrreio](https://github.com/fabiogomes95/korreio) | Arruma os metadados dos livros e manda para o Kindle, no Linux; em desenvolvimento | Python, Qt |
 | [Luma Control](https://github.com/fabiogomes95/luma-control) | Gerencia a tela inicial de TVs LG; em desenvolvimento | Rust, Tauri, React |
 
 ### Atualmente estudando
