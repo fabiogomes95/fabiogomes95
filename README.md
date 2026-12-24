@@ -1,99 +1,89 @@
-# Fabio Gomes
+# Fábio Gomes
 
-Automação • Sistemas Internos • Integração • Saúde • Python
+**[fabiogomes95.github.io/portfolio](https://fabiogomes95.github.io/portfolio/)** · [LinkedIn](https://linkedin.com/in/fabiogsilva95) · [fabiogsilva@disroot.org](mailto:fabiogsilva@disroot.org)
 
-🇺🇸 [English](#english) | 🇧🇷 [Português](#português)
+[English](#english) | [Português](#português)
 
 ---
 
 ## English
 
-IT professional building automation, backend systems and SaaS products for real-world healthcare and hospitality operations.
+Python developer working on back-end, automation and internal systems. I run the system a public hospital in Brazil uses every day for reception, management and public health billing.
 
-Creator of the HMPCF Automation System — cutting manual rework, automating Brazil's BPA/SUS public health reporting, and tying together admin workflows end to end — and of BarrioERP, a multi-tenant SaaS ERP built from the ground up for restaurant management.
+### Featured projects
 
-### Focus Areas
-- Python
-- FastAPI
-- Automation/RPA
-- Systems Integration
-- Healthcare/GovTech
-- SaaS & Multi-tenancy
-- React & TypeScript
-- PostgreSQL
+**[HMPCF Automation System](https://github.com/fabiogomes95/HMPCF-Automation-System)** · in production
 
-### Featured Projects
+Reception, management dashboard and SUS (public health) billing for a municipal hospital.
 
-#### HMPCF Automation System
-Hospital automation system in production at a public hospital in Brazil:
-- digital patient reception
-- real-time management dashboard
-- BPA/SUS billing automation
-- workflow integration & process automation
+- Generates the BPA-I billing file, validated byte by byte against the DATASUS layout.
+- Shows patient visits to management in real time.
+- Audits every write and runs encrypted nightly backups, with restores tested.
 
-GitHub:
-https://github.com/fabiogomes95/HMPCF-Automation-System
+`FastAPI` `PostgreSQL` `React` `Firebird` `pytest`
 
-#### BarrioERP
-Multi-tenant SaaS ERP for restaurants, from single bars to multi-branch operations:
-- tables, orders & kitchen display system (KDS)
-- payments, cash sessions & inventory
-- reservations & staff management
-- role-based access control (RBAC)
+**BarrioERP** · private code, demo on request
 
-GitHub:
-https://github.com/fabiogomes95/BarrioERP
+Multi-tenant ERP for bars and restaurants: tables, tabs, kitchen, cash register and stock.
+
+- Isolates each business's data on the back-end.
+- Defines permissions per role (RBAC).
+- Uses optimistic locking on open tabs, so simultaneous edits can't corrupt totals.
+
+`FastAPI` `SQLAlchemy` `PostgreSQL` `React` `TypeScript`
+
+### Other projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [CoTrip](https://github.com/fabiogomes95/cotrip) ([live](https://cotrip-chi.vercel.app)) | Shared boards for planning group trips | Next.js, Prisma, PostgreSQL |
+| [Chapa Delivery](https://github.com/fabiogomes95/chapa-delivery) | Burger shop delivery with Pix and real-time tracking; prototype | FastAPI, React, PostgreSQL |
+| [Cadastro Único Service Log](https://github.com/fabiogomes95/cadunico-extremoz) | Offline front-desk app for a social registry office; in production | Electron, SQLite |
+| [io.legenda](https://github.com/fabiogomes95/iolegenda) | Downloads and syncs subtitles on Linux | Rust, Tauri, React |
+| [Luma Control](https://github.com/fabiogomes95/luma-control) | Manages the home screen of LG TVs; in development | Rust, Tauri, React |
 
 ### Currently learning
-- Next.js & the React ecosystem
-- Prisma ORM
-- Multi-tenant architecture
-- CI/CD & Docker Compose
-- Automated testing (pytest)
+
+Next.js and the React ecosystem, Prisma ORM, multi-tenant architecture, CI/CD and Docker Compose, automated testing with pytest.
 
 ---
 
 ## Português
 
-Profissional de TI com foco em automação operacional, backend e produtos SaaS para operações reais de saúde e gastronomia.
+Desenvolvedor Python com foco em back-end, automação e sistemas internos. Mantenho em produção o sistema que um hospital municipal usa todos os dias na recepção, na gestão e no faturamento do SUS.
 
-Desenvolvedor do HMPCF Automation System, plataforma de automação hospitalar que reduz retrabalho, automatiza o faturamento BPA/SUS e integra os fluxos administrativos do hospital ponta a ponta, e do BarrioERP, ERP SaaS multi-tenant construído do zero para gestão de restaurantes.
+### Projetos em destaque
 
-### Áreas de Interesse
-- Python
-- FastAPI
-- Automação/RPA
-- Integração de Sistemas
-- Saúde/GovTech
-- SaaS & Multi-tenancy
-- React & TypeScript
-- PostgreSQL
+**[HMPCF Automation System](https://github.com/fabiogomes95/HMPCF-Automation-System)** · em produção
 
-### Projetos em Destaque
+Recepção, painel gerencial e faturamento do SUS de um hospital municipal.
 
-#### HMPCF Automation System
-Sistema de automação hospitalar em produção em um hospital municipal:
-- recepção digital de pacientes
-- painel gerencial em tempo real
-- faturamento BPA/SUS
-- integração de fluxos e automação de processos
+- Gera o arquivo BPA-I do faturamento, validado byte a byte contra o layout do DATASUS.
+- Mostra os atendimentos em tempo real para a gestão.
+- Registra toda escrita em auditoria e faz backup noturno criptografado, com restauração testada.
 
-GitHub:
-https://github.com/fabiogomes95/HMPCF-Automation-System
+`FastAPI` `PostgreSQL` `React` `Firebird` `pytest`
 
-#### BarrioERP
-ERP SaaS multi-tenant para restaurantes, de pequenos bares a redes com várias filiais:
-- mesas, comandas e KDS (tela da cozinha)
-- pagamentos, sessões de caixa e estoque
-- reservas e gestão de equipe
-- controle de acesso por papéis (RBAC)
+**BarrioERP** · código privado, demonstração sob pedido
 
-GitHub:
-https://github.com/fabiogomes95/BarrioERP
+ERP multi-tenant para bares e restaurantes: mesas, comandas, cozinha, caixa e estoque.
+
+- Isola os dados de cada estabelecimento no back-end.
+- Define permissões por função (RBAC).
+- Usa optimistic locking nas comandas, para edições simultâneas não corromperem valores.
+
+`FastAPI` `SQLAlchemy` `PostgreSQL` `React` `TypeScript`
+
+### Outros projetos
+
+| Projeto | O que faz | Stack |
+|---|---|---|
+| [CoTrip](https://github.com/fabiogomes95/cotrip) ([ao vivo](https://cotrip-chi.vercel.app)) | Quadros compartilhados para planejar viagens em grupo | Next.js, Prisma, PostgreSQL |
+| [Chapa Delivery](https://github.com/fabiogomes95/chapa-delivery) | Delivery de hamburgueria com Pix e acompanhamento em tempo real; protótipo | FastAPI, React, PostgreSQL |
+| [Controle de Atendimentos do Cadastro Único](https://github.com/fabiogomes95/cadunico-extremoz) | App offline para a recepção do Cadastro Único; em produção | Electron, SQLite |
+| [io.legenda](https://github.com/fabiogomes95/iolegenda) | Baixa e sincroniza legendas no Linux | Rust, Tauri, React |
+| [Luma Control](https://github.com/fabiogomes95/luma-control) | Gerencia a tela inicial de TVs LG; em desenvolvimento | Rust, Tauri, React |
 
 ### Atualmente estudando
-- Next.js e o ecossistema React
-- Prisma ORM
-- Arquitetura multi-tenant
-- CI/CD e Docker Compose
-- Testes automatizados (pytest)
+
+Next.js e o ecossistema React, Prisma ORM, arquitetura multi-tenant, CI/CD e Docker Compose, testes automatizados com pytest.
